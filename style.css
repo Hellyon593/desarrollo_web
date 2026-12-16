@@ -1,0 +1,228 @@
+
+/* =================================
+   ESTILOS GENERALES
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* =================================
+   MENU DE NAVEGACION
+================================= */
+
+.navbar {
+    background-color: #101c35 !important;
+}
+
+.navbar-brand {
+    color: #ffc107 !important;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    font-weight: 600;
+    margin-left: 10px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* =================================
+   SECCION INICIO
+================================= */
+
+.inicio-section {
+    background: linear-gradient(135deg, #101c35, #07509a);
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+}
+
+.descripcion-inicio {
+    max-width: 750px;
+}
+
+/* =================================
+   TITULOS DE SECCIONES
+================================= */
+
+.titulo-seccion {
+    color: #101c35;
+    margin-bottom: 15px;
+}
+
+/* =================================
+   QUIENES SOMOS
+================================= */
+
+.imagen-nosotros {
+    max-height: 350px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.imagen-nosotros:hover {
+    transform: scale(1.03);
+}
+
+/* =================================
+   TARJETAS DE SERVICIOS
+================================= */
+
+.tarjeta-servicio {
+    border: none;
+    border-top: 4px solid #07509a;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+.tarjeta-servicio h3 {
+    color: #07509a;
+}
+
+/* =================================
+   FORMULARIO DE CONTACTO
+================================= */
+
+.form-control {
+    border-radius: 6px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #07509a;
+    box-shadow: 0 0 0 0.2rem rgba(7, 80, 154, 0.15);
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+/* =================================
+   BOTONES
+================================= */
+
+.btn {
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #07509a;
+    border-color: #07509a;
+}
+
+.btn-primary:hover {
+    background-color: #101c35;
+    border-color: #101c35;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+}
+
+/* =================================
+   INFORMACION ADICIONAL
+================================= */
+
+.informacion-adicional {
+    background-color: #eaf2fa;
+    border-left: 5px solid #07509a;
+}
+
+/* =================================
+   VIDEO
+================================= */
+
+.video-container {
+    max-width: 850px;
+}
+
+/* =================================
+   PIE DE PAGINA
+================================= */
+
+.footer-soptec {
+    background-color: #101c35;
+}
+
+.footer-soptec hr {
+    border-color: #ffffff;
+    opacity: 0.3;
+}
+
+/* =================================
+   ADAPTACION A CELULARES
+================================= */
+
+@media (max-width: 576px) {
+
+    .inicio-section {
+        min-height: auto;
+        padding: 30px 15px;
+    }
+
+    .inicio-section h1 {
+        font-size: 2rem;
+    }
+
+    .inicio-section h3 {
+        font-size: 1.2rem;
+    }
+
+    .inicio-section .btn {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    .imagen-nosotros {
+        max-height: 280px;
+    }
+
+}
+/* ENCABEZADO PRINCIPAL */
+
+.encabezado-soptec {
+    background-color: #101c35;
+    color: #ffffff;
+    border-bottom: 2px solid #ffc107;
+}
+
+.encabezado-soptec h1 {
+    color: #ffc107;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.encabezado-soptec p {
+    margin-bottom: 0;
+    font-size: 1rem;
+}

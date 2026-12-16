@@ -1,51 +1,131 @@
-<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SopTec PC - Servicios Tecnologicos</title>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <title>SopTec PC - Servicios Tecnológicos</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
  <!-- ENCABEZADO -->
-    <header>
-        <h1>SopTec PC</h1>
-        <p>Experiencia y Tecnología a tu Alcance</p>
-    </header>
+   <header class="encabezado-soptec text-center py-3">
+    <h1>SopTec PC</h1>
+    <p>Experiencia y Tecnología a tu Alcance</p>
+</header>
 
     <!-- MENU DE NAVEGACION -->
-    <nav>
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#nosotros">Quiénes Somos</a></li>
-            <li><a href="#servicios">Servicios</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
-    </nav>
+   
+<!-- MENU DE NAVEGACION -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#inicio">
+            SopTec PC
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuPrincipal"
+            aria-controls="menuPrincipal"
+            aria-expanded="false"
+            aria-label="Abrir menú de navegación">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#inicio">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#nosotros">Quiénes Somos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#servicios">Servicios</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contacto">Contacto</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
 
     <!-- CONTENIDO PRINCIPAL -->
     <main>
 
-        <!-- SECCION INICIO -->
-        <section id="inicio">
-            <h2>Bienvenidos a SopTec PC</h2>
+       
+<!-- SECCION INICIO -->
+<section id="inicio" class="inicio-section text-white text-center py-5">
 
-            <p>
-                Somos una microempresa dedicada a brindar
-                soluciones tecnológicas mediante el mantenimiento,
-                reparación y venta de equipos informáticos.
-                Nuestro objetivo es ofrecer un servicio de calidad
-                y confianza para todos nuestros clientes.
+    <div class="container py-5">
+
+        <h1 class="display-4 fw-bold mb-3">
+            Bienvenidos a SopTec PC
+        </h1>
+
+        <h3 class="text-warning mb-4">
+            Experiencia y Tecnología a tu Alcance
+        </h3>
+
+        <p class="lead mx-auto mb-4 descripcion-inicio">
+            Somos una microempresa dedicada a brindar
+            soluciones tecnológicas mediante el mantenimiento,
+            reparación y venta de equipos informáticos.
+            Nuestro objetivo es ofrecer un servicio de calidad
+            y confianza para todos nuestros clientes.
+        </p>
+
+        <a href="#servicios" class="btn btn-warning btn-lg fw-bold me-2">
+            Nuestros servicios
+        </a>
+
+        <a href="#contacto" class="btn btn-outline-light btn-lg">
+            Contáctanos
+        </a>
+
+    </div>
+
+</section>
+
+
+        
+<!-- SECCIÓN QUIÉNES SOMOS -->
+<section id="nosotros" class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="titulo-seccion fw-bold">Quiénes Somos</h2>
+            <p class="text-muted">
+                Conoce más sobre nuestro emprendimiento tecnológico
             </p>
+        </div>
 
-        </section>
+        <div class="row align-items-center g-4">
 
-        <!-- SECCIÓN QUIÉNES SOMOS -->
-        <section id="nosotros">
-            <h2>Quiénes Somos</h2>
+            <article class="col-lg-7">
 
-            <article>
+                <h3 class="mb-3">Tecnología, calidad y confianza</h3>
+
                 <p>
                     SopTec PC es un emprendimiento tecnológico
                     ubicado en la ciudad de Cayambe, dedicado
@@ -75,150 +155,366 @@
                     la confianza y la satisfacción de nuestros
                     clientes.
                 </p>
+
             </article>
+
+            <div class="col-lg-5 text-center">
 
                 <img src="imagenes/soptec.jpg"
                      alt="Servicios técnicos de SopTec PC"
-                     width="400">
+                     class="img-fluid rounded shadow imagen-nosotros">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 
 
-        </section>
+        
+<!-- SECCION SERVICIOS -->
+<section id="servicios" class="py-5">
 
-        <!-- SECCION SERVICIOS -->
-        <section id="servicios">
-            <h2>Nuestros Servicios</h2>
+    <div class="container">
 
-            <ul>
-                <li>Mantenimiento preventivo de computadoras.</li>
-                <li>Reparación de laptops y computadoras de escritorio.</li>
-                <li>Mantenimiento y reparación de impresoras.</li>
-                <li>Reparación electrónica y microelectrónica.</li>
-                <li>Instalación de programas y sistemas operativos.</li>
-                <li>Venta de equipos y accesorios tecnológicos.</li>
-            </ul>
-
-        </section>
-
-        <!-- SECCION CONTACTO -->
-        <section id="contacto">
-            <h2>Contáctanos</h2>
-
-            <p>
-                <strong>Correo electrónico:</strong>
-                <a href="mailto:soptec-pc@hotmail.com">
-                    soptec-pc@hotmail.com
-                </a>
+        <div class="text-center mb-5">
+            <h2 class="titulo-seccion fw-bold">Nuestros Servicios</h2>
+            <p class="text-muted">
+                Soluciones tecnológicas para tus equipos y necesidades.
             </p>
+        </div>
 
-            <p>
-                <strong>Teléfono:</strong>
-                <a href="tel:+593979181647">
-                    +593 979181647
-                </a>
+        <div class="row g-4">
+
+            <!-- Servicio 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm tarjeta-servicio">
+                    <div class="card-body text-center p-4">
+                        <h3 class="h5 fw-bold">Mantenimiento preventivo</h3>
+                        <p class="card-text">
+                            Limpieza y mantenimiento de computadoras
+                            para mejorar su funcionamiento y rendimiento.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm tarjeta-servicio">
+                    <div class="card-body text-center p-4">
+                        <h3 class="h5 fw-bold">Reparación de equipos</h3>
+                        <p class="card-text">
+                            Reparación de laptops y computadoras
+                            de escritorio para solucionar problemas técnicos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm tarjeta-servicio">
+                    <div class="card-body text-center p-4">
+                        <h3 class="h5 fw-bold">Servicio de impresoras</h3>
+                        <p class="card-text">
+                            Mantenimiento y reparación de impresoras
+                            para garantizar su correcto funcionamiento.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm tarjeta-servicio">
+                    <div class="card-body text-center p-4">
+                        <h3 class="h5 fw-bold">Microelectrónica</h3>
+                        <p class="card-text">
+                            Reparación electrónica y revisión
+                            de componentes mediante trabajos técnicos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm tarjeta-servicio">
+                    <div class="card-body text-center p-4">
+                        <h3 class="h5 fw-bold">Instalación de programas</h3>
+                        <p class="card-text">
+                            Instalación y configuración de programas
+                            y sistemas operativos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Servicio 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm tarjeta-servicio">
+                    <div class="card-body text-center p-4">
+                        <h3 class="h5 fw-bold">Venta de tecnología</h3>
+                        <p class="card-text">
+                            Venta de equipos y accesorios tecnológicos
+                            para diferentes necesidades.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        
+<!-- SECCION CONTACTO -->
+<section id="contacto" class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="titulo-seccion fw-bold">Contáctanos</h2>
+            <p class="text-muted">
+                Estamos listos para ayudarte con tus necesidades tecnológicas.
             </p>
+        </div>
 
-            <p>
-                <strong>Dirección:</strong>
-                Avenida Víctor Cartagena y Chile,
-                Cayambe - Ecuador.
-            </p>
+        <div class="row g-4">
 
-            <h3>Redes sociales</h3>
+            <!-- INFORMACION DE CONTACTO -->
+            <div class="col-lg-5">
 
-            <ul>
-                <li>
+                <div class="bg-white p-4 rounded shadow-sm h-100">
+
+                    <h3 class="h4 fw-bold mb-4">Información de contacto</h3>
+
+                    <p>
+                        <strong>Correo electrónico:</strong><br>
+                        <a href="mailto:soptec-pc@hotmail.com">
+                            soptec-pc@hotmail.com
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>Teléfono:</strong><br>
+                        <a href="tel:+593979181647">
+                            +593 979181647
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>Dirección:</strong><br>
+                        Avenida Víctor Cartagena y Chile,
+                        Cayambe - Ecuador.
+                    </p>
+
+                    <hr>
+
+                    <h3 class="h5 fw-bold">Redes sociales</h3>
+
                     <a href="https://www.facebook.com/soptec.pc.2025"
-                       target="_blank">
-                        Facebook SopTec PC
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-primary me-2 mb-2">
+                        Facebook
                     </a>
-                </li>
 
-                <li>
-                    <a href="@soptecpc"
-                       target="_blank">
-                        Tik Tok soptecpc
+                    <a href="mailto:soptec-pc@hotmail.com"
+                       class="btn btn-outline-primary mb-2">
+                        Enviar correo
                     </a>
-                </li>
-            </ul>
 
-        </section>
+                </div>
 
-        <!-- SECCIÓN VIDEO -->
-        <section id="video">
-            <h2>Conoce más sobre la tecnología</h2>
+            </div>
 
-            <p>
-                Aprende sobre el mantenimiento y cuidado
-                de los equipos informáticos.
-            </p>
+            <!-- FORMULARIO -->
+            <div class="col-lg-7">
 
-            <iframe
-                width="560"
-                height="315"
-                src="https://www.youtube.com/embed/BCnQGgctQ_Y"
-                title="Video sobre mantenimiento de computadoras"
-                allowfullscreen>
-            </iframe>
+                <div class="bg-white p-4 rounded shadow-sm">
 
-        </section>
+                    <h3 class="h4 fw-bold mb-4">Envíanos un mensaje</h3>
 
-        <!-- INFORMACION COMPLEMENTARIA -->
-        <aside>
-            <h2>Información adicional</h2>
+                    <form action="mailto:soptec-pc@hotmail.com"
+                          method="post"
+                          enctype="text/plain">
 
-            <p>
-                <strong>Atención:</strong>
-                Servicio técnico para computadoras,
-                laptops e impresoras.
-            </p>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">
+                                Nombre completo
+                            </label>
+                            <input type="text"
+                                   class="form-control"
+                                   id="nombre"
+                                   name="Nombre"
+                                   placeholder="Escribe tu nombre"
+                                   required>
+                        </div>
 
-            <p>
-                <strong>Ubicación:</strong>
-                Cayambe, Ecuador.
-            </p>
+                        <div class="mb-3">
+                            <label for="correo" class="form-label">
+                                Correo electrónico
+                            </label>
+                            <input type="email"
+                                   class="form-control"
+                                   id="correo"
+                                   name="Correo"
+                                   placeholder="ejemplo@correo.com"
+                                   required>
+                        </div>
 
-            <p>
-                <strong>Compromiso:</strong>
-                Calidad, responsabilidad y confianza
-                en cada servicio.
-            </p>
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">
+                                Asunto
+                            </label>
+                            <input type="text"
+                                   class="form-control"
+                                   id="asunto"
+                                   name="Asunto"
+                                   placeholder="Motivo de tu consulta"
+                                   required>
+                        </div>
 
-        </aside>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">
+                                Mensaje
+                            </label>
+                            <textarea class="form-control"
+                                      id="mensaje"
+                                      name="Mensaje"
+                                      rows="4"
+                                      placeholder="Escribe tu mensaje"
+                                      required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Enviar mensaje
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        
+<!-- SECCION VIDEO -->
+<section id="video" class="py-5">
+
+    <div class="container text-center">
+
+        <h2 class="titulo-seccion fw-bold mb-3">
+            Conoce más sobre la tecnología
+        </h2>
+
+        <p class="text-muted mb-4">
+            Aprende sobre el mantenimiento y cuidado
+            de los equipos informáticos.
+        </p>
+
+        
+<div class="ratio ratio-16x9 mx-auto video-container">
+
+    <iframe
+        src="https://www.youtube.com/embed/BCnQGgctQ_Y"
+        title="Video sobre mantenimiento de computadoras"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+
+    </div>
+
+</section>
+
+
+        
+<!-- INFORMACION COMPLEMENTARIA -->
+<aside class="container py-4">
+
+    <div class="row">
+
+        <div class="col-12">
+
+            <div class="informacion-adicional p-4 rounded shadow-sm text-center">
+
+                <h2 class="h4 fw-bold mb-3">
+                    Información adicional
+                </h2>
+
+                <p>
+                    <strong>Atención:</strong>
+                    Servicio técnico para computadoras,
+                    laptops e impresoras.
+                </p>
+
+                <p>
+                    <strong>Ubicación:</strong>
+                    Cayambe, Ecuador.
+                </p>
+
+                <p class="mb-0">
+                    <strong>Compromiso:</strong>
+                    Calidad, responsabilidad y confianza
+                    en cada servicio.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</aside>
 
 
     </main>
 
-    <!-- PIE DE PÁGINA -->
-    <footer>
-        <p>Estudiante: Klever Monteros</p>
+    
+<!-- PIE DE PAGINA -->
+<footer class="footer-soptec text-white text-center py-4">
 
-        <p>Asignatura: Desarrollo Web</p>
+    <div class="container">
 
-        <p>© 2026 SopTec PC. Todos los derechos reservados.</p>
-    </footer>
+        <h3 class="h5 fw-bold">SopTec PC</h3>
+
+        <p>Experiencia y Tecnología a tu Alcance</p>
+
+        <hr>
+
+        <p class="mb-1">Estudiante: Klever Monteros</p>
+
+        <p class="mb-1">Asignatura: Desarrollo Web</p>
+
+        <p class="mb-0">
+            © 2026 SopTec PC. Todos los derechos reservados.
+        </p>
+
+    </div>
+
+</footer>
 
 
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
 
 
-=======
-
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desarrollo Web</title>
-</head>
-<body>
-
-    <h1>Desarrollo Web</h1>
-
-    <h2>Proyecto de aprendizaje y creacion de paginas web utilizando HTML.</h2>
-
-    <h3>Desarrollado por: Klever Monteros</h3>
-
-</body>
-</html>
->>>>>>> 27c04c05a2917a4058a29a46274ccc89cb1775e4
